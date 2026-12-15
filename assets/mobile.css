@@ -1,0 +1,68 @@
+/* AAPSP — cabeçalho e primeira dobra no celular. Nada aqui vale acima de 900px. */
+.hdr-burger,.hdr-panel,.mlang-top{display:none}
+@media (max-width:900px){
+  html.mnav header{position:sticky;top:0;z-index:50;background:#FFFFFF}
+  html.mnav header>div:first-child{display:none!important}
+  html.mnav .hdr-main{flex-wrap:nowrap!important;padding:12px 16px!important;gap:12px!important}
+  html.mnav .hdr-main img{height:44px!important}
+  html.mnav .hdr-nav{display:none!important}
+  html.mnav .hdr-main>a:first-child{flex:0 1 auto;min-width:0}
+  html.mnav .hdr-main img{max-width:100%;object-fit:contain;object-position:left center}
+  html.mnav .mlang-top{display:flex;gap:4px;margin-left:auto;flex:none}
+  html.mnav .mlang-top a{display:inline-flex;align-items:center;justify-content:center;width:34px;height:34px;border-radius:999px;border:1px solid #CBD5E1;background:#FFFFFF}
+  html.mnav .mlang-top a.on{border:2px solid #2B4A6F;background:#EEF1FA}
+  html.mnav .mlang-top svg{width:20px;height:14px}
+  html.mnav .hdr-burger{display:inline-flex;align-items:center;justify-content:center;flex:none;width:44px;height:44px;margin-left:0;border:1px solid #CBD5E1;border-radius:8px;background:#FFFFFF;color:#22262B;cursor:pointer;padding:0}
+  html.mnav .hdr-burger svg{display:block}
+  html.mnav .hdr-burger .x{display:none}
+  html.mnav header.open .hdr-burger .x{display:block}
+  html.mnav header.open .hdr-burger .bars{display:none}
+  html.mnav header.open .hdr-panel{display:block}
+  .hdr-panel{border-top:1px solid #E1E7EE;padding:8px 16px 20px;max-height:calc(100vh - 69px);overflow-y:auto;font-family:Montserrat,Arial,sans-serif}
+  .hdr-panel .mlinks a{display:block;padding:14px 4px;border-bottom:1px solid #EEF2E9;color:#22262B;text-decoration:none;font-weight:600;font-size:17px}
+  .hdr-panel .mlinks a.cta{border:0;margin-top:16px;background:#2B4A6F;color:#FBFAF7;text-align:center;border-radius:6px;padding:14px}
+  .hdr-panel .mlang{display:flex;gap:8px;flex-wrap:wrap;margin-top:18px}
+  .hdr-panel .mlang a{font-size:13px}
+  .hdr-panel .mfoot{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-top:18px;font-size:14px;color:#3A3F46}
+  .hdr-panel .mfoot a{color:#22262B;font-weight:600;text-decoration:none}
+  html.mnav h1{font-size:36px!important;line-height:1.15!important}
+  html.mnav div[style*="padding: 88px 24px 96px"]{padding:36px 20px 48px!important;gap:36px!important}
+  html.mnav div[style*="padding: 88px 24px 96px"]>div:first-child{gap:20px!important}
+  html.mnav section p[style*="font-size: 19px"]{font-size:17px!important}
+}
+@media (max-width:380px){
+  html.mnav .hdr-main{gap:8px!important;padding:10px 12px!important}
+  html.mnav .hdr-main img{height:36px!important}
+  html.mnav .mlang-top a{width:30px;height:30px}
+}
+@media (max-width:600px){
+  html.mnav div[style*="width: 250px; height: 250px; border-radius: 50%"]{display:none!important}
+  html.mnav div[style*="padding: 88px 24px 96px"] a[style*="padding: 16px 26px"],
+  html.mnav div[style*="padding: 88px 24px 96px"] a[style*="padding: 14px 24px"]{flex:1 1 100%;text-align:center}
+}
+/* desktop header: room for the Transparency link (27/11/2026) */
+@media (min-width: 900px){html.mnav .hdr-nav{gap:15px!important;font-size:14px!important}html.mnav .hdr-main{gap:18px!important}html.mnav .hdr-main > a img{height:56px!important}}
+/* AAPSP liquid glass no selo do hero, adaptado de rdev/liquid-glass-react (MIT), 04/12/2026 */
+div[style*="width: 250px; height: 250px; border-radius: 50%"],.aapsp-glass{position:relative;isolation:isolate;--lg-a:135deg;background:radial-gradient(120% 120% at 30% 20%,rgba(255,255,255,.94) 0%,rgba(238,242,246,.80) 55%,rgba(214,224,236,.72) 100%)!important;-webkit-backdrop-filter:blur(12px) saturate(180%);backdrop-filter:blur(12px) saturate(180%);box-shadow:0 22px 48px rgba(28,47,71,.18),0 2px 6px rgba(28,47,71,.08),inset 0 1px 0 rgba(255,255,255,.9),inset 0 -12px 26px rgba(43,74,111,.10),inset 0 0 0 1px rgba(255,255,255,.55)!important;transition:scale .5s cubic-bezier(.2,.8,.2,1),box-shadow .5s}
+div[style*="width: 250px; height: 250px; border-radius: 50%"]::before,.aapsp-glass::before{content:"";position:absolute;inset:0;border-radius:50%;padding:1.5px;background:linear-gradient(var(--lg-a),rgba(255,255,255,.95),rgba(43,74,111,.22) 40%,rgba(255,255,255,.12) 60%,rgba(43,74,111,.35));-webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask-composite:exclude;pointer-events:none;z-index:2}
+div[style*="width: 250px; height: 250px; border-radius: 50%"]::after,.aapsp-glass::after{content:"";position:absolute;left:16%;right:16%;top:5%;height:34%;border-radius:50%;background:linear-gradient(180deg,rgba(255,255,255,.42),rgba(255,255,255,0));pointer-events:none;z-index:2}
+div[style*="width: 250px; height: 250px; border-radius: 50%"] img,.aapsp-glass img{position:relative;z-index:1}
+div[style*="width: 250px; height: 250px; border-radius: 50%"]:hover,.aapsp-glass:hover{scale:1.03;box-shadow:0 28px 60px rgba(28,47,71,.22),0 3px 8px rgba(28,47,71,.10),inset 0 1px 0 rgba(255,255,255,.95),inset 0 -12px 26px rgba(43,74,111,.12),inset 0 0 0 1px rgba(255,255,255,.6)!important}
+@media (prefers-reduced-motion:reduce){div[style*="width: 250px; height: 250px; border-radius: 50%"],.aapsp-glass{transition:none}div[style*="width: 250px; height: 250px; border-radius: 50%"]:hover,.aapsp-glass:hover{scale:1}}
+/* AAPSP liquid glass nos botões, mesma base do selo (rdev/liquid-glass-react, MIT), 04/12/2026 */
+.aapsp-btn-glass{position:relative;isolation:isolate;--lg-a:135deg;transition:translate .35s cubic-bezier(.2,.8,.2,1),box-shadow .35s,filter .35s}
+.aapsp-btn-glass.is-solid{background-image:linear-gradient(180deg,rgba(255,255,255,.22) 0%,rgba(255,255,255,.06) 48%,rgba(0,0,0,.07) 100%)!important;box-shadow:0 8px 22px rgba(28,47,71,.20),0 1px 3px rgba(28,47,71,.12),inset 0 1px 0 rgba(255,255,255,.35),inset 0 -2px 6px rgba(0,0,0,.12)}
+.aapsp-btn-glass.is-outline{background:radial-gradient(120% 140% at 30% 0%,rgba(255,255,255,.88),rgba(238,242,246,.58))!important;-webkit-backdrop-filter:blur(10px) saturate(180%);backdrop-filter:blur(10px) saturate(180%);box-shadow:0 6px 18px rgba(28,47,71,.10),inset 0 1px 0 rgba(255,255,255,.9),inset 0 -2px 6px rgba(43,74,111,.08)}
+.aapsp-btn-glass::before{content:"";position:absolute;inset:0;border-radius:inherit;padding:1px;background:linear-gradient(var(--lg-a),rgba(255,255,255,.75),rgba(255,255,255,.08) 40%,rgba(255,255,255,0) 60%,rgba(255,255,255,.45));-webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask-composite:exclude;pointer-events:none}
+.aapsp-btn-glass.is-outline::before{background:linear-gradient(var(--lg-a),rgba(255,255,255,1),rgba(43,74,111,.15) 40%,rgba(255,255,255,0) 60%,rgba(43,74,111,.32))}
+.aapsp-btn-glass:hover{translate:0 -1px;filter:brightness(1.05)}
+.aapsp-btn-glass.is-solid:hover{box-shadow:0 12px 28px rgba(28,47,71,.26),0 2px 4px rgba(28,47,71,.14),inset 0 1px 0 rgba(255,255,255,.4),inset 0 -2px 6px rgba(0,0,0,.12)}
+.aapsp-btn-glass.is-outline:hover{box-shadow:0 10px 24px rgba(28,47,71,.14),inset 0 1px 0 rgba(255,255,255,.95),inset 0 -2px 6px rgba(43,74,111,.10)}
+@media (prefers-reduced-motion:reduce){.aapsp-btn-glass{transition:none}.aapsp-btn-glass:hover{translate:none}}
+/* AAPSP liquid glass nos cards, mesma base do selo e dos botões (rdev/liquid-glass-react, MIT), 04/12/2026 */
+.aapsp-card-glass{--lg-a:135deg;isolation:isolate;background:radial-gradient(130% 120% at 20% 0%,rgba(255,255,255,.97) 0%,rgba(246,248,251,.92) 55%,rgba(236,241,247,.86) 100%)!important;-webkit-backdrop-filter:blur(14px) saturate(180%);backdrop-filter:blur(14px) saturate(180%);box-shadow:0 10px 30px rgba(28,47,71,.08),0 1px 3px rgba(28,47,71,.06),inset 0 1px 0 rgba(255,255,255,.95),inset 0 -8px 20px rgba(43,74,111,.04)!important;transition:box-shadow .35s,translate .35s cubic-bezier(.2,.8,.2,1)}
+.aapsp-card-glass:not([style*="position: absolute"]):not([style*="position:absolute"]){position:relative}
+.aapsp-card-glass::before{content:"";position:absolute;inset:0;border-radius:inherit;padding:1px;pointer-events:none;z-index:3;-webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask-composite:exclude;background:linear-gradient(var(--lg-a),rgba(255,255,255,0) 0%,rgba(255,255,255,.95) 25%,rgba(43,74,111,.22) 60%,rgba(255,255,255,.6) 85%,rgba(255,255,255,0) 100%)}
+.aapsp-card-glass:hover{box-shadow:0 18px 42px rgba(28,47,71,.13),0 2px 6px rgba(28,47,71,.07),inset 0 1px 0 rgba(255,255,255,1),inset 0 -8px 20px rgba(43,74,111,.05)!important}
+.aapsp-card-glass.is-link:hover{translate:0 -3px}
+@media (prefers-reduced-motion:reduce){.aapsp-card-glass{transition:none}.aapsp-card-glass.is-link:hover{translate:none}}

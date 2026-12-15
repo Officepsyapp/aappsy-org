@@ -1,0 +1,257 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AAPSP — Candidatura de membro</title>
+<link rel="icon" href="/assets/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#FFFFFF}
+a{color:#2B4A6F}a:hover{color:#1C2F47}
+@keyframes galScroll{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+.gal-track{animation:galScroll 48s linear infinite}
+.gal:hover .gal-track{animation-play-state:paused}
+@media (prefers-reduced-motion: reduce){.gal-track{animation:none}.gal{overflow-x:auto !important}}
+@media (max-width: 900px){.plans{grid-template-columns:repeat(2,minmax(0,1fr)) !important}.apoio-grid{grid-template-columns:minmax(0,1fr) !important}}
+@media (max-width: 520px){.plans{grid-template-columns:minmax(0,1fr) !important}}
+</style>
+<script src="/assets/site.js?v=5" defer></script>
+<script src="/assets/wix.js?v=2" defer></script>
+<script>document.documentElement.className+=" mnav"</script>
+<link rel="stylesheet" href="/assets/mobile.css?v=7">
+<script src="/assets/mobile.js?v=10" defer></script>
+<style>@media (min-width: 1180px){.hdr-main{flex-wrap:nowrap!important}.hdr-nav{flex-wrap:nowrap!important;white-space:nowrap}}@media (min-width: 1180px) and (max-width: 1300px){.hdr-nav{gap:16px!important;font-size:14px!important}}@media (max-width: 600px){div:has(> div[style*="width: 250px; height: 250px; border-radius: 50%"]){flex-wrap:wrap!important;justify-content:center!important}div[style*="width: 250px; height: 250px; border-radius: 50%"]{margin:8px auto 0!important;width:180px!important;height:180px!important}div[style*="width: 250px; height: 250px; border-radius: 50%"] img{max-width:85%!important;height:auto!important}}</style>
+<style>
+.im-req{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:8px}
+.im-req div{background:#fff;border:1px solid #E1E7EE;border-radius:10px;padding:14px 16px;display:flex;flex-direction:column;gap:2px}
+.im-req b{font-family:'Cormorant Garamond',Georgia,serif;font-weight:600;font-size:24px;color:#1C2F47}.im-req span{font-size:13.5px;color:#3A3F46}
+.im-fs{min-width:0;border:1px solid #E1E7EE;border-radius:12px;padding:26px 24px 24px;margin:0;display:flex;flex-direction:column;gap:16px}
+.im-fs legend{max-width:100%;white-space:normal;font-family:'Cormorant Garamond',Georgia,serif;font-size:24px;padding:0 10px;color:#22262B}
+.im-g{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px 20px}.im-g3{grid-template-columns:repeat(3,minmax(0,1fr))}
+.im-w2{grid-column:span 2}.im-w3{grid-column:span 3}
+.im-fs label{display:flex;flex-direction:column;gap:6px;font-size:14px;font-weight:600;color:#22262B}
+.im-fs input:not([type=checkbox]),.im-fs select{font:400 15px Montserrat,Arial,sans-serif;padding:11px 12px;border:1px solid #CBD5E1;border-radius:7px;background:#fff;color:#22262B}
+.im-fs input:focus,.im-fs select:focus{outline:2px solid #2B4A6F;outline-offset:1px}
+.im-fs .bad{border-color:#B22234!important;background:#FFF6F6!important}
+.im-h{margin:0;font-size:14px;line-height:1.6;color:#3A3F46}
+.im-docs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.im-doc{background:#F4F7FA;border:1px dashed #B8C4D3;border-radius:10px;padding:14px;font-weight:600!important;font-size:13.5px!important;line-height:1.45}
+.im-doc em{color:#B22234;font-style:normal}.im-doc input{font-size:13px!important;padding:8px!important}
+.im-ck{flex-direction:row!important;align-items:flex-start;gap:10px!important;font-weight:400!important;line-height:1.55;color:#22262B}
+.im-ck input{margin-top:4px;width:18px;height:18px;flex:none;accent-color:#2B4A6F}
+.im-pay{border-color:#2B4A6F;background:#F7F9FE}
+[hidden]{display:none!important}
+.im-planos{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.im-plano{flex-direction:row!important;align-items:flex-start;gap:12px!important;background:#fff;border:1px solid #CBD5E1;border-radius:10px;padding:16px;cursor:pointer}
+.im-plano:has(input:checked){border-color:#2B4A6F;box-shadow:0 0 0 1px #2B4A6F}
+.im-plano input{margin-top:3px;width:18px;height:18px;flex:none;accent-color:#2B4A6F}
+.im-plano span{display:flex;flex-direction:column;gap:4px}.im-plano b{font-size:16px;color:#22262B}.im-plano small{font-size:13.5px;font-weight:400;color:#3A3F46}
+.im-card{background:#fff;border:1px solid #CBD5E1;border-radius:8px;padding:16px}
+.im-btn{background:#2B4A6F;color:#fff;border:0;font:700 16px Montserrat,Arial,sans-serif;padding:16px 28px;border-radius:6px;cursor:pointer}
+.im-btn[disabled]{opacity:.55;cursor:wait}
+.im-msg{background:#FFF1F1;border:1px solid #E7B5B5;color:#7A1520;border-radius:8px;padding:14px 16px;font-size:14.5px;line-height:1.55}
+@media (max-width:720px){.im-planos{grid-template-columns:minmax(0,1fr)}.im-fs{padding:20px 14px}.im-fs legend{font-size:20px}.im-g,.im-g3,.im-docs,.im-req{grid-template-columns:minmax(0,1fr)}.im-w2,.im-w3{grid-column:auto}}
+</style>
+<script src="https://js.stripe.com/v3/" defer></script>
+<style>.im-cats{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}@media (max-width:720px){.im-cats{grid-template-columns:minmax(0,1fr)}}</style>
+<script id="wix-site-script" src="https://manage.wix.com/_api/headless-business-setup/v1/headless-business/site-script.js" data-client-id="79cd8318-0e67-4958-ba2c-ec331cab5998" async></script></head>
+<body>
+<div style="font-family: Montserrat, Arial, sans-serif; color: #22262B; background: #FFFFFF; width: 100%">
+
+<header style="background: #FFFFFF; border-bottom: 1px solid #E1E7EE">
+  <div style="max-width: 1200px; margin: 0 auto; padding: 10px 24px; display: flex; justify-content: flex-end; flex-wrap: wrap; gap: 20px; align-items: center; font-size: 13px; color: #3A3F46">
+    <span>contact@aappsy.org</span>
+    <a href="/pt-br/donate.html" style="color: #B22234; font-weight: 700; text-decoration: none">Doe</a>
+    <a href="https://www.instagram.com/aapsp_association/" target="_blank" rel="noopener" aria-label="Instagram @aapsp_association" style="display: inline-flex; align-items: center; color: #3A3F46; text-decoration: none"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display: block"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.4" cy="6.6" r="1" fill="currentColor" stroke="none"/></svg></a>
+    <a href="https://www.facebook.com/profile.php?id=61558687405766" target="_blank" rel="noopener" aria-label="Facebook AAPSP" style="display: inline-flex; align-items: center; color: #3A3F46; text-decoration: none"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display: block"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg></a>
+    <a href="https://www.linkedin.com/company/aapsp-association/" target="_blank" rel="noopener" aria-label="LinkedIn AAPSP" style="display: inline-flex; align-items: center; color: #3A3F46; text-decoration: none"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display: block"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M8 10v7M8 7v.01M12 17v-4a2 2 0 0 1 4 0v4M12 10v7"/></svg></a>
+    <nav aria-label="Idioma" style="display: flex; gap: 6px">
+      <a href="/member-application.html" style="display: inline-flex; align-items: center; gap: 6px; padding: 4px 10px; border-radius: 999px; border: 1px solid #CBD5E1; color: #22262B; text-decoration: none; font-weight: 600"><svg aria-hidden="true" width="20" height="13" viewBox="0 0 19 10" style="display: block; border-radius: 2px"><rect width="19" height="10" fill="#B22234"/><rect y="0.769" width="19" height="0.769" fill="#FFFFFF"/><rect y="2.308" width="19" height="0.769" fill="#FFFFFF"/><rect y="3.846" width="19" height="0.769" fill="#FFFFFF"/><rect y="5.385" width="19" height="0.769" fill="#FFFFFF"/><rect y="6.923" width="19" height="0.769" fill="#FFFFFF"/><rect y="8.462" width="19" height="0.769" fill="#FFFFFF"/><rect width="7.6" height="5.385" fill="#3C3B6E"/></svg>EN</a>
+      <a href="/pt-br/candidatura-membro.html" style="display: inline-flex; align-items: center; gap: 6px; padding: 4px 10px; border-radius: 999px; background: #2B4A6F; color: #FBFAF7; text-decoration: none; font-weight: 600"><svg aria-hidden="true" width="20" height="14" viewBox="0 0 20 14" style="display: block; border-radius: 2px"><rect width="20" height="14" fill="#009C3B"/><polygon points="10,1.6 18.4,7 10,12.4 1.6,7" fill="#FFDF00"/><circle cx="10" cy="7" r="3.4" fill="#002776"/></svg>PT-BR</a>
+      <a href="/pt-pt/candidatura-membro.html" style="display: inline-flex; align-items: center; gap: 6px; padding: 4px 10px; border-radius: 999px; border: 1px solid #CBD5E1; color: #22262B; text-decoration: none; font-weight: 600"><svg aria-hidden="true" width="20" height="14" viewBox="0 0 30 20" style="display: block; border-radius: 2px"><rect width="30" height="20" fill="#FF0000"/><rect width="12" height="20" fill="#006600"/><circle cx="12" cy="10" r="4" fill="#FFCC00"/></svg>PT-PT</a>
+    </nav>
+    <a href="/pt-br/member.html" style="color: #22262B; font-weight: 600; text-decoration: none">Área do membro</a>
+  </div>
+  <div style="max-width: 1200px; margin: 0 auto; padding: 18px 24px 22px; display: flex; flex-wrap: wrap; gap: 24px; align-items: center; justify-content: space-between" class="hdr-main">
+    <a href="/pt-br/index.html" aria-label="Início AAPSP"><img src="/assets/fd5bbb8579e3f3d26b97930e51694df5.png" alt="AAPSP, American Association of Portuguese Speaking Psychoanalysts" style="height: 64px; width: auto; display: block"></a>
+    <nav aria-label="Principal" class="hdr-nav" style="display: flex; flex-wrap: wrap; gap: 22px; align-items: center; justify-content: flex-end; font-size: 15px; font-weight: 600">
+      <a href="/pt-br/who-we-are.html" style="color: #22262B; text-decoration: none">Quem Somos</a>
+      <a href="/pt-br/membership.html" aria-current="page" style="color: #2B4A6F; text-decoration: none; border-bottom: 3px solid #2B4A6F; padding-bottom: 4px">Filiação</a>
+      <a href="/pt-br/events.html" style="color: #22262B; text-decoration: none">Eventos</a>
+      <a href="https://cursos.aappsy.org/" style="color: #22262B; text-decoration: none">Cursos</a>
+      <a href="/pt-br/publications.html" style="color: #22262B; text-decoration: none">Produção Científica</a>
+      <a href="/pt-br/members.html" style="color: #22262B; text-decoration: none">Membros</a>
+      <a href="/pt-br/blog.html" style="color: #22262B; text-decoration: none">Blog</a>
+      <a href="/pt-br/transparency.html" style="color: #22262B; text-decoration: none">Transparência</a>
+      <a href="/pt-br/contact.html" style="color: #22262B; text-decoration: none">Contato</a>
+    </nav>
+  </div>
+</header>
+
+<section style="background: #F4F7FA">
+  <div style="max-width: 1000px; margin: 0 auto; padding: 56px 24px 48px; display: flex; flex-direction: column; gap: 16px">
+    <p style="margin: 0; font-size: 13px; color: #6B7178"><a href="/pt-br/index.html" style="color: #6B7178; text-decoration: none">Início</a> › <a href="/pt-br/membership.html" style="color: #6B7178; text-decoration: none">Filiação</a> › <span style="color: #22262B; font-weight: 600">Candidatura de membro</span></p>
+    <p style="margin: 0; font-size: 13px; font-weight: 600; letter-spacing: 0.18em; text-transform: uppercase; color: #2B4A6F">Membro individual</p>
+    <h1 style="margin: 0; font-family: 'Cormorant Garamond', Georgia, serif; font-weight: 600; font-size: 44px; line-height: 1.15">Filie-se à AAPSP.</h1>
+    <div style="width: 160px; height: 4px; background: linear-gradient(90deg, #2B4A6F 0%, #2B4A6F 60%, #B22234 60%, #B22234 80%, #F9D02B 80%, #F9D02B 100%)"></div>
+    <p style="margin: 0; font-size: 18px; line-height: 1.7; color: #3A3F46; max-width: 760px">Escolha a categoria, preencha os dados, envie os documentos e cadastre o cartão ou a conta bancária. <b>Nada é cobrado agora:</b> a anuidade só é cobrada se a Diretoria aprovar a candidatura. Aprovada, você recebe a carteira de membro digital.</p>
+  </div>
+</section>
+
+<section style="background: #FFFFFF; border-top: 1px solid #E1E7EE">
+  <form id="im-form" novalidate style="max-width: 1000px; margin: 0 auto; padding: 56px 24px 88px; display: flex; flex-direction: column; gap: 36px">
+
+    <fieldset class="im-fs"><legend>1. Categoria</legend>
+      <div class="im-cats">
+        <label class="im-plano"><input type="radio" name="categoria" value="S" required><span><b>Estudante (S)</b><small>US$ 50 por ano. Em formação psicanalítica de 3 anos.</small></span></label>
+        <label class="im-plano"><input type="radio" name="categoria" value="P" required><span><b>Psicanalista (P)</b><small>US$ 100 por ano. Formação psicanalítica concluída.</small></span></label>
+        <label class="im-plano"><input type="radio" name="categoria" value="PP" required><span><b>Psicoterapeuta Psicanalítico (PP)</b><small>US$ 100 por ano. Formação em psicoterapia de 2 anos.</small></span></label>
+        <label class="im-plano"><input type="radio" name="categoria" value="APP" required><span><b>Psicanálise Aplicada (APP)</b><small>US$ 100 por ano. Psicologia, psiquiatria, aconselhamento ou área afim.</small></span></label>
+      </div>
+    </fieldset>
+
+    <fieldset class="im-fs"><legend>2. Seus dados</legend>
+      <div class="im-g">
+        <label class="im-w2">Nome completo (como deve sair na carteira)<input name="nome" required maxlength="160"></label>
+        <label>E-mail (recebe as respostas)<input name="email" type="email" required maxlength="200"></label>
+        <label>Telefone / WhatsApp<input name="telefone" required maxlength="40"></label>
+        <label>País onde mora<input name="pais" required maxlength="80" placeholder="Brasil, Portugal, EUA…"></label>
+        <label>Cidade<input name="cidade" required maxlength="80"></label>
+      </div>
+    </fieldset>
+
+    <fieldset class="im-fs"><legend>3. Formação</legend>
+      <div class="im-g">
+        <label class="im-w2" data-cats="S P PP"><span data-cats="S">Instituição onde faz a formação psicanalítica</span><span data-cats="P">Instituição da formação psicanalítica</span><span data-cats="PP">Instituição da formação em psicoterapia</span><input name="instituicao_formadora" required maxlength="200"></label>
+        <label data-cats="S">Ano de início da formação<input name="ano_inicio" required inputmode="numeric" maxlength="4"></label>
+        <label data-cats="P PP">Ano de conclusão<input name="ano_conclusao" required inputmode="numeric" maxlength="4"></label>
+        <label data-cats="P PP">Duração da formação (anos)<input name="anos_formacao" required inputmode="decimal" data-min-P="3" data-min-PP="2"></label>
+        <label data-cats="P">Horas de análise pessoal<input name="horas_analise" required inputmode="numeric" data-min-P="150"></label>
+        <label data-cats="P">Horas de supervisão<input name="horas_supervisao" required inputmode="numeric" data-min-P="150"></label>
+        <label class="im-w2" data-cats="APP">Profissão / área de atuação<input name="profissao" required maxlength="160" placeholder="Psicólogo(a), psiquiatra, conselheiro(a) em saúde mental…"></label>
+        <label>Curso de graduação (ensino superior)<input name="graduacao_curso" required maxlength="160"></label>
+        <label>Instituição da graduação<input name="graduacao_instituicao" required maxlength="200"></label>
+      </div>
+    </fieldset>
+
+    <fieldset class="im-fs"><legend>4. Documentos</legend>
+      <p class="im-h">PDF, JPG ou PNG, até 20 MB cada. Aceitamos documentos em português, inglês ou espanhol.</p>
+      <div class="im-docs">
+        <label class="im-doc" data-cats="S">Comprovante de matrícula na formação psicanalítica <em>*</em><input type="file" name="matricula" accept=".pdf,.jpg,.jpeg,.png" required></label>
+        <label class="im-doc" data-cats="P PP">Certificado de conclusão da formação <em>*</em><input type="file" name="certificado_formacao" accept=".pdf,.jpg,.jpeg,.png" required></label>
+        <label class="im-doc">Diploma de graduação (ensino superior) <em>*</em><input type="file" name="diploma" accept=".pdf,.jpg,.jpeg,.png" required></label>
+        <label class="im-doc" data-cats="P">Declaração das horas de análise pessoal <em>*</em><input type="file" name="declaracao_analise" accept=".pdf,.jpg,.jpeg,.png" required></label>
+        <label class="im-doc" data-cats="P">Declaração das horas de supervisão <em>*</em><input type="file" name="declaracao_supervisao" accept=".pdf,.jpg,.jpeg,.png" required></label>
+        <label class="im-doc">Foto para a carteira de membro (rosto de frente, JPG ou PNG, até 3 MB) <em>*</em><input type="file" name="foto" accept=".jpg,.jpeg,.png" required data-max="3"></label>
+        <label class="im-doc" data-cats="APP">Licença profissional (opcional)<input type="file" name="licenca" accept=".pdf,.jpg,.jpeg,.png"></label>
+        <label class="im-doc">Outro documento (opcional)<input type="file" name="outros_1" accept=".pdf,.jpg,.jpeg,.png"></label>
+      </div>
+    </fieldset>
+
+    <fieldset class="im-fs"><legend>5. Declarações</legend>
+      <label class="im-ck"><input type="checkbox" name="decl_veracidade" required><span>Declaro que as informações e os documentos enviados são verdadeiros.</span></label>
+      <label class="im-ck"><input type="checkbox" name="decl_nao_licenca" required><span>Entendo que a filiação à AAPSP é um vínculo associativo e <b>não</b> constitui acreditação, certificação, licença nem habilitação profissional, e que a licença para exercer nos EUA depende do board de cada estado. Consulte um advogado.</span></label>
+      <label class="im-ck"><input type="checkbox" name="consent_dados" required><span>Autorizo a AAPSP a usar estes dados e documentos para analisar a candidatura e, se aprovada, emitir a minha carteira de membro.</span></label>
+      <label class="im-ck"><input type="checkbox" name="consent_diretorio" required><span>Autorizo a publicação no diretório de membros do site da AAPSP (aba Membros): nome, foto, categoria, cidade e país, instituição de formação e número de membro. Posso pedir a retirada a qualquer momento por contact@aappsy.org.</span></label>
+    </fieldset>
+
+    <fieldset class="im-fs im-pay"><legend>6. Anuidade e forma de pagamento</legend>
+      <p class="im-h"><b>Nada será cobrado agora.</b> Anuidade da categoria escolhida: <b id="im-preco">—</b> por ano. A cobrança só acontece se a Diretoria aprovar a candidatura, e você recebe um e-mail antes. Se não for aprovada, nada é cobrado.</p>
+      <p class="im-h">Você pode usar cartão ou conta bancária nos EUA. Os dados ficam guardados com segurança pelo processador de pagamentos (Stripe); a AAPSP não vê nem armazena os números.</p>
+      <label class="im-ck"><input type="checkbox" name="consent_cobranca" required><span>Autorizo a AAPSP a cobrar nesta forma de pagamento (cartão ou conta bancária), <b>somente se a candidatura for aprovada</b>, a anuidade da categoria escolhida (US$ 50 para Estudante; US$ 100 para P, PP e APP), uma vez por ano. Entendo que a filiação se renova automaticamente a cada 12 meses pelo valor vigente, com aviso por e-mail antes da primeira cobrança e 30 dias antes de cada renovação, e que posso cancelar a renovação a qualquer momento antes do novo ciclo.</span></label>
+      <input type="hidden" name="idioma" value="pt-br">
+      <div id="im-card" class="im-card" hidden></div>
+    </fieldset>
+
+    <div id="im-msg" class="im-msg" role="alert" hidden></div>
+    <div style="display: flex; flex-wrap: wrap; gap: 14px; align-items: center">
+      <button id="im-btn" type="submit" class="im-btn">Enviar documentos e cadastrar o pagamento</button>
+      <span id="im-prog" style="font-size: 14px; color: #6B7178"></span>
+    </div>
+  </form>
+
+  <div id="im-ok" hidden style="max-width: 760px; margin: 0 auto; padding: 72px 24px 96px; text-align: center; flex-direction: column; gap: 16px">
+    <h2 style="margin: 0; font-family: 'Cormorant Garamond', Georgia, serif; font-weight: 600; font-size: 36px">Candidatura recebida.</h2>
+    <p style="margin: 0; font-size: 17px; line-height: 1.7; color: #3A3F46">Enviamos uma confirmação para o e-mail informado. A Comissão de Membros vai analisar a documentação e pode pedir esclarecimentos. <b>Nada foi cobrado</b>: a anuidade só é cobrada se a candidatura for aprovada.</p>
+  </div>
+</section>
+
+<footer style="background: #EEF2F6; color: #3A3F46">
+  <div style="max-width: 1200px; margin: 0 auto; padding: 64px 24px 32px; display: flex; flex-wrap: wrap; gap: 48px; justify-content: space-between">
+    <div style="flex: 1 1 280px; display: flex; gap: 20px; align-items: center">
+      <img src="/assets/c97a6c8f70dc4b9d8a35a436601a6b67.png" alt="Selo da AAPSP" style="width: 120px; height: 120px">
+      <p style="margin: 0; font-size: 14px; line-height: 1.6">American Association of Portuguese Speaking Psychoanalysts Inc.<br>Organização sem fins lucrativos 501(c)(3) · EIN 92-2521903</p>
+    </div>
+    <div style="flex: 1 1 220px; display: flex; flex-direction: column; gap: 8px; font-size: 14px">
+      <p style="margin: 0; font-weight: 700; color: #22262B">Contato</p>
+      <p style="margin: 0">345 North Ave, Wakefield, MA 01880</p>
+      <a href="mailto:contact@aappsy.org" style="color: #2B4A6F">contact@aappsy.org</a>
+      <a href="https://www.instagram.com/aapsp_association/" target="_blank" rel="noopener" style="display: inline-flex; align-items: center; gap: 8px; color: #2B4A6F; text-decoration: none"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display: block"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.4" cy="6.6" r="1" fill="currentColor" stroke="none"/></svg>@aapsp_association</a>
+      <a href="https://www.facebook.com/profile.php?id=61558687405766" target="_blank" rel="noopener" style="display: inline-flex; align-items: center; gap: 8px; color: #2B4A6F; text-decoration: none"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display: block"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>Facebook AAPSP</a>
+      <a href="https://www.linkedin.com/company/aapsp-association/" target="_blank" rel="noopener" style="display: inline-flex; align-items: center; gap: 8px; color: #2B4A6F; text-decoration: none"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display: block"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M8 10v7M8 7v.01M12 17v-4a2 2 0 0 1 4 0v4M12 10v7"/></svg>LinkedIn AAPSP</a>
+    </div>
+    <div style="flex: 1 1 220px; display: flex; flex-direction: column; gap: 8px; font-size: 14px">
+      <p style="margin: 0; font-weight: 700; color: #22262B">Navegue</p>
+      <a href="/pt-br/who-we-are.html" style="color: #3A3F46">Quem Somos</a>
+      <a href="/pt-br/membership.html" style="color: #3A3F46">Filiação</a>
+      <a href="/pt-br/events.html" style="color: #3A3F46">Eventos</a>
+      <a href="/pt-br/transparency.html" style="color: #3A3F46">Transparência</a>
+      <a href="/pt-br/publications.html" style="color: #3A3F46">Produção Científica</a>
+      <a href="/pt-br/donate.html" style="color: #3A3F46">Doe</a>
+    </div>
+  </div>
+  <div style="max-width: 1200px; margin: 0 auto; padding: 20px 24px 32px; border-top: 1px solid #D3DCE7; font-size: 13px; color: #6B7178; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px">
+    <span>© 2026 AAPSP. Todos os direitos reservados.</span>
+    <span>English · Português (Brasil) · Português (Portugal)</span>
+  </div>
+</footer>
+
+</div>
+<script>
+(function(){
+var API='https://wdvopsqovyefpqxwdxxo.supabase.co/functions/v1/membro-candidatura';
+var F=document.getElementById('im-form'),B=document.getElementById('im-btn'),M=document.getElementById('im-msg'),P=document.getElementById('im-prog'),C=document.getElementById('im-card'),PR=document.getElementById('im-preco');
+var SLOTS=['matricula','certificado_formacao','diploma','declaracao_analise','declaracao_supervisao','foto','licenca','outros_1'];
+var PRECO={S:'US$ 50',P:'US$ 100',PP:'US$ 100',APP:'US$ 100'};
+var TXT={campos:'Preencha os campos destacados.',min:'Os campos destacados estão abaixo do mínimo exigido para esta categoria.',tipo:'Envie arquivos em PDF, JPG ou PNG (a foto, só JPG ou PNG).',grande:'Arquivo grande demais: até 20 MB por documento e 3 MB para a foto.',rede:'Não foi possível enviar agora. Confira sua conexão e tente de novo.',pag:'O cadastro da forma de pagamento ainda não está disponível. Escreva para contact@aappsy.org.',limite:'Muitas tentativas. Aguarde uma hora ou escreva para contact@aappsy.org.',cartao:'A forma de pagamento não foi confirmada. Confira os dados ou use outra.',cat:'Escolha a categoria.',up:'Enviando documentos',card:'Agora informe o cartão ou a conta bancária e confirme. Nada será cobrado agora.',conf:'Confirmar pagamento e enviar candidatura'};
+var TK=new URLSearchParams(location.search).get('tk');
+var estado=null,stripe=null,els=null;
+function cat(){var r=F.querySelector('input[name=categoria]:checked');return r?r.value:'';}
+function aplica(){var c=cat();F.querySelectorAll('[data-cats]').forEach(function(el){var on=!!c&&(' '+el.getAttribute('data-cats')+' ').indexOf(' '+c+' ')>=0;el.hidden=!on;
+el.querySelectorAll('input,select').forEach(function(i){i.disabled=!on;});if(el.tagName==='INPUT')el.disabled=!on;});
+PR.textContent=PRECO[c]||'—';}
+F.querySelectorAll('input[name=categoria]').forEach(function(r){r.addEventListener('change',aplica);});
+var q=(new URLSearchParams(location.search).get('cat')||'').toUpperCase();if(PRECO[q]){F.querySelector('input[name=categoria][value='+q+']').checked=true;}
+aplica();
+function msg(t){M.textContent=t;M.hidden=!t;if(t)M.scrollIntoView({behavior:'smooth',block:'center'});}
+function marca(n){var e=F.elements[n];if(e&&e.classList)e.classList.add('bad');}
+function dados(){var d={};Array.prototype.forEach.call(F.elements,function(e){if(!e.name||e.disabled||e.type==='file'||(e.type==='radio'&&!e.checked))return;d[e.name]=e.type==='checkbox'?e.checked:e.value.trim();});return d;}
+function valida(){F.querySelectorAll('.bad').forEach(function(e){e.classList.remove('bad');});var ok=true,min=false,c=cat();
+if(!c){msg(TXT.cat);return false;}
+Array.prototype.forEach.call(F.elements,function(e){if(!e.name||e.disabled||e.type==='radio')return;if(e.required&&((e.type==='checkbox'&&!e.checked)||(e.type==='file'&&!e.files.length)||(e.type!=='checkbox'&&e.type!=='file'&&!e.value.trim()))){e.classList.add('bad');ok=false;}
+var mn=e.getAttribute('data-min-'+c);if(mn&&e.value.trim()&&Number(e.value.replace(',','.'))<Number(mn)){e.classList.add('bad');min=true;}
+if(e.type==='file'&&e.files.length){var f=e.files[0],tp=e.name==='foto'?['image/jpeg','image/png']:['application/pdf','image/jpeg','image/png'],lim=(e.name==='foto'?3:20)*1024*1024;
+if(tp.indexOf(f.type)<0){e.classList.add('bad');msg(TXT.tipo);ok=false;}else if(f.size>lim){e.classList.add('bad');msg(TXT.grande);ok=false;}}});
+if(!ok&&M.hidden)msg(TXT.campos);else if(min){msg(TXT.min);ok=false;}return ok;}
+function post(o){return fetch(API,{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify(o)}).then(function(r){return r.json().then(function(j){j._s=r.status;return j;});});}
+function erro(j){if(j.erro==='campos_obrigatorios'||j.erro==='documentos_obrigatorios'){(j.faltam||[]).forEach(marca);return msg(TXT.campos);}if(j.erro==='requisito_minimo'){(j.abaixo||[]).forEach(marca);return msg(TXT.min);}if(j.erro==='tipo_de_arquivo'){marca(j.slot);return msg(TXT.tipo);}if(j.erro==='tamanho_de_arquivo'){marca(j.slot);return msg(TXT.grande);}if(j.erro==='pagamento_indisponivel')return msg(TXT.pag);if(j.erro==='muitas_tentativas')return msg(TXT.limite);if(j.erro==='cartao_nao_confirmado')return msg(TXT.cartao);msg(TXT.rede);}
+function sobe(u){var f=F.elements[u.slot].files[0];var fd=new FormData();fd.append('cacheControl','3600');fd.append('',f);return fetch(u.url,{method:'PUT',body:fd}).then(function(r){if(!r.ok)throw new Error('upload '+u.slot);});}
+function iniciar(){var docs=[];SLOTS.forEach(function(s){var e=F.elements[s];if(e&&!e.disabled&&e.files.length){var f=e.files[0];docs.push({slot:s,nome:f.name,tipo:f.type,tamanho:f.size});}});
+var texto=F.querySelector('input[name=consent_cobranca]').parentNode.textContent.trim();
+var corpo={acao:'iniciar',dados:dados(),docs:docs,texto_consentimento:texto};if(TK)corpo.teste_k=TK;
+return post(corpo).then(function(j){if(!j.ok){erro(j);throw 0;}estado=j;var n=0;P.textContent=TXT.up+' (0/'+j.uploads.length+')…';
+return j.uploads.reduce(function(p,u){return p.then(function(){return sobe(u).then(function(){n++;P.textContent=TXT.up+' ('+n+'/'+j.uploads.length+')…';});});},Promise.resolve());}).then(function(){
+stripe=Stripe(estado.stripe.publishable);els=stripe.elements({clientSecret:estado.stripe.client_secret,locale:'pt-BR',appearance:{variables:{colorPrimary:'#2B4A6F',fontFamily:'Montserrat, Arial, sans-serif'}}});
+var pe=els.create('payment',{layout:'tabs'});C.hidden=false;pe.mount(C);P.textContent=TXT.card;B.textContent=TXT.conf;
+Array.prototype.forEach.call(F.elements,function(e){if(e!==B&&e.tagName!=='FIELDSET')e.disabled=true;});C.scrollIntoView({behavior:'smooth',block:'center'});});}
+function concluir(){return stripe.confirmSetup({elements:els,redirect:'if_required',confirmParams:{return_url:location.href}}).then(function(r){if(r.error){msg(r.error.message||TXT.cartao);throw 0;}
+return post({acao:'concluir',id:estado.id,token:estado.token});}).then(function(j){if(!j.ok){erro(j);throw 0;}F.hidden=true;var ok=document.getElementById('im-ok');ok.hidden=false;ok.style.display='flex';ok.style.flexDirection='column';ok.style.gap='16px';ok.scrollIntoView({behavior:'smooth'});if(window.gtag)gtag('event','membro_candidatura',{categoria:cat()});});}
+F.addEventListener('submit',function(ev){ev.preventDefault();msg('');if(!estado&&!valida())return;B.disabled=true;
+(estado?concluir():iniciar()).catch(function(e){if(e!==0)msg(TXT.rede);}).then(function(){B.disabled=false;});});
+})();
+</script>
+
+</body>
+</html>
