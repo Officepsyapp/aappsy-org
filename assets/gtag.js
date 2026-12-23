@@ -15,7 +15,9 @@
   window.gtag("js", new Date());
   window.gtag("config", TAG);
 
-  var RSVP = /\b(rsvp|send my interest|enviar meu interesse|enviar o meu interesse|get notified|avise-me|quero ser avisad|join a group|participe de um grupo|participe num grupo|inscrev)/i;
+  var RSVP = /\b(rsvp|send my interest|enviar meu interesse|enviar o meu interesse|get notified|avise-me|quero ser avisad|join a group|participe de um grupo|participe num grupo|inscrev|confirmar (a )?presen)/i;
+  /* 23/12/2026: os botoes de filiacao mudaram ("Filie-se agora mesmo") e a candidatura ganhou pagina propria */
+  var FILIACAO = /(candidatura-membro|member-application|instituto-membro-candidatura)/;
 
   function disparar(tipo) {
     try {
@@ -28,7 +30,7 @@
     if (!el) return;
     var href = (el.getAttribute("href") || "").toLowerCase();
     var texto = (el.textContent || "").trim();
-    if (href.indexOf("pricing-plans") !== -1 || /^(apply as|candidatar-se como|candidatar como|candidate-se como)/i.test(texto)) return disparar("membro");
+    if (FILIACAO.test(href) || href.indexOf("pricing-plans") !== -1 || /^(apply as|candidatar-se como|candidatar como|candidate-se como)/i.test(texto)) return disparar("membro");
     if (href.indexOf("mailto:") === 0) return disparar("contato");
     if (RSVP.test(texto)) return disparar("rsvp");
   }, true);
